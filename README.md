@@ -42,11 +42,8 @@ Ce projet est le fruit de **plusieurs années de travail**, mené à temps perdu
 
 Ce dépôt est la **vitrine du projet** : on y suit l'avancement, les captures d'écran et les annonces. Le code source n'est pas public.
 
-> 🎁 **Bientôt : une version gratuite !**
-> Nous travaillons actuellement sur une version **entièrement gratuite** du logiciel, dédiée au **diagnostic** (lecture des codes défaut) et au **suivi des données en temps réel** (live data). Elle sera disponible sous peu.
->
-> 🔌 Le diagnostic se fera directement par la **prise OBD2** du véhicule, avec une interface **Tactrix OpenPort 2.0**.
-> D'autres adaptateurs OBD2 pourraient aussi fonctionner, mais ils n'ont pas été testés.
+> 🔌 **Bientôt : le diagnostic et les données en temps réel**
+> Lecture des codes défaut et suivi des données en temps réel (live data), directement par la **prise OBD2** du véhicule.
 
 ---
 
@@ -84,7 +81,7 @@ Ce dépôt est la **vitrine du projet** : on y suit l'avancement, les captures d
 - [x] Éditeur de calibration
 - [x] Diagnostic de base
 - [x] Ouverture et modification de fichiers ROM réels
-- [ ] Version gratuite : diagnostic et données en temps réel *(bientôt)*
+- [ ] Diagnostic et données en temps réel par la prise OBD2 *(bientôt)*
 - [ ] Datalog
 - [ ] Lecture de l'ECU
 - [ ] Reprogrammation de l'ECU
@@ -97,7 +94,7 @@ Le détail de chaque version est dans le [journal des changements](CHANGELOG.md)
 
 Projet en développement. Toute intervention sur un ECU comporte des risques. Utilisation à vos propres risques.
 
-Honda, Acura, K-series, Tactrix et OpenPort sont des marques de leurs propriétaires respectifs. Vectune n'est ni affilié à ces entreprises, ni approuvé par elles.
+Honda, Acura et K-series sont des marques de leurs propriétaires respectifs. Vectune n'est ni affilié à Honda, ni approuvé par Honda.
 
 ---
 

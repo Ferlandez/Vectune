@@ -42,11 +42,8 @@ This project is the result of **several years of work**, done in spare time, out
 
 This repository is the **project showcase**: it follows progress, screenshots and announcements. The source code is not public.
 
-> 🎁 **Coming soon: a free version!**
-> We are currently working on a **completely free** version of the software, dedicated to **diagnostics** (trouble code reading) and **live data tracking**. It will be available soon.
->
-> 🔌 Diagnostics will work directly through the vehicle's **OBD2 port**, using a **Tactrix OpenPort 2.0** interface.
-> Other OBD2 adapters may also work, but they have not been tested.
+> 🔌 **Coming soon: diagnostics and live data**
+> Trouble code reading and live data tracking, straight through the vehicle's **OBD2 port**.
 
 ---
 
@@ -84,7 +81,7 @@ This repository is the **project showcase**: it follows progress, screenshots an
 - [x] Calibration editor
 - [x] Basic diagnostics
 - [x] Open and edit real ROM files
-- [ ] Free version: diagnostics and live data *(coming soon)*
+- [ ] Diagnostics and live data through the OBD2 port *(coming soon)*
 - [ ] Datalogging
 - [ ] ECU reading
 - [ ] ECU reflashing
@@ -97,7 +94,7 @@ Details for each version are in the [changelog](CHANGELOG.md) (in French).
 
 Project in development. Any work on an ECU carries risks. Use at your own risk.
 
-Honda, Acura, K-series, Tactrix and OpenPort are trademarks of their respective owners. Vectune is not affiliated with or endorsed by these companies.
+Honda, Acura and K-series are trademarks of their respective owners. Vectune is not affiliated with or endorsed by Honda.
 
 ---
 
